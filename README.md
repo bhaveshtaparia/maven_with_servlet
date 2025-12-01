@@ -39,3 +39,22 @@ The **`pom.xml`** file:
 ### Final Step: Build Automation
 
 Now Maven has everything needed to create a JAR/WAR file, so it creates them with the help of **plugins**.
+
+#### Building the WAR file
+
+**Option 1: Command Line**
+```bash
+mvn clean package
+```
+
+**Option 2: IntelliJ IDEA**
+- Click on Maven icon on the right side
+- Navigate to Lifecycle
+- Double click on `package`
+
+
+(war Generated in target folder.)
+
+#### Deployment
+
+Now put the WAR file in `tomcat/webapps/` to deploy the application.
